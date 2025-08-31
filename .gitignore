@@ -1,0 +1,15 @@
+# Build output directory
+/bin
+
+# Monkey C Intermediate Representation
+*.mir
+
+# Personal developer key - DO NOT COMMIT!
+developer_key
+developer_key.der
+
+# IDE-specific files
+.vscode/
+
+# macOS files
+.DS_Store
